@@ -2,19 +2,19 @@
   "articles": [
     {
       "path": "about.html",
-      "title": "About this site",
-      "description": "Some additional details about the website",
+      "title": "Estefania Soto",
+      "description": "Welcome to a student website by a student at Santa Barbara City College.",
       "author": [],
-      "contents": "\n\n\n\n",
-      "last_modified": "2026-11-28T23:23:35+00:00"
+      "contents": "\nWelcome\nHi! My name is Estefania Soto. I am a student at Santa Barbara City College.\nA question I care about\nI care about is how bilingualism influence self–esteem among Mexican-American and Chicano college students. Many students navigate between two languages and cultures, and I am interested in understanding how these experiences shape confidence and identity. This topic is important to me because I my self grew up between two languages and cultures. I also care about this topic because bilingualism is often as educational skill, but it also play an important role in mental health.\nSomething I have learned with data\nI have learn in PSY 150, is how researchers use data to investigate and answer psychological questions. Through my project, I learned to analyze and interpret data related to bilingualism ans self-esteem and learned how statistical evidence can be used to explore patterns in human behavior.\n\n\n\n",
+      "last_modified": "2026-11-28T23:52:03+00:00"
     },
     {
       "path": "index.html",
       "title": "Estefania Soto",
       "description": "Welcome to a student website by a student at Santa Barbara City College.\n",
       "author": [],
-      "contents": "\nWelcome\nHi! My name is Estefania Soto. I am a student at Santa Barbara City College.\nA question I care about\nOne question I care about is how bilingualism influence self–esteem among Mexican-American and Chicano college students. Many students navigate between two languages and cultures, and I am interested in understanding how these experiences shape confidence and identity. This topic is important to me because I my self grew up between two languages and cultures. I also care about this topic because bilingualism is often as educational skill, but it also play an important role in mental health.\n##Something I have learn with data\nSomething I have learn in PSY 150, is how researchers use data to investigate and answer psychological questions. Through my project, I learned to analyze and interpret data related to bilingualism ans self-esteem and learned how statistical evidence can be used to explore patterns in human behavior.\n\n\n\n",
-      "last_modified": "2026-11-28T23:23:36+00:00"
+      "contents": "\nWelcome\nHi! My name is Estefania Soto. I am a student at Santa Barbara City College.\nA question I care about\nI care about is how bilingualism influence self–esteem among Mexican-American and Chicano college students. Many students navigate between two languages and cultures, and I am interested in understanding how these experiences shape confidence and identity. This topic is important to me because I my self grew up between two languages and cultures. I also care about this topic because bilingualism is often as educational skill, but it also play an important role in mental health.\nSomething I have learned with data\nI have learn in PSY 150, is how researchers use data to investigate and answer psychological questions. Through my project, I learned to analyze and interpret data related to bilingualism ans self-esteem and learned how statistical evidence can be used to explore patterns in human behavior.\n\n\n\n",
+      "last_modified": "2026-11-28T23:52:04+00:00"
     }
   ],
   "collections": []
