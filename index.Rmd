@@ -8,11 +8,16 @@ site: distill::distill_website
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = FALSE)
 ```
-## Welcome
-Hi! My name is Estefania Soto. I am a student at Santa Barbara City College.
- 
-## A question I care about  
-One question I care about is how bilingualism influence self--esteem among Mexican-American and Chicano college students. Many students navigate between two languages and cultures, and I am interested in understanding how these experiences shape confidence and identity. This topic is important to me because I my self grew up between two languages and cultures. I also care about this topic because bilingualism is often as educational skill, but it also play an important role in mental health.
 
-##Something I have learn with data
-Something I have learn in PSY 150, is how researchers use data to investigate and answer psychological questions. Through my project, I learned to analyze and interpret data related to bilingualism ans self-esteem and learned how statistical evidence can be used to explore patterns in human behavior.
+
+## Welcome
+
+Hi! My name is Estefania Soto. I am a student at Santa Barbara City College.
+
+## A question I care about
+
+I care about is how bilingualism influence self--esteem among Mexican-American and Chicano college students. Many students navigate between two languages and cultures, and I am interested in understanding how these experiences shape confidence and identity. This topic is important to me because I my self grew up between two languages and cultures. I also care about this topic because bilingualism is often as educational skill, but it also play an important role in mental health.
+
+## Something I have learned with data
+
+I have learn in PSY 150, is how researchers use data to investigate and answer psychological questions. Through my project, I learned to analyze and interpret data related to bilingualism ans self-esteem and learned how statistical evidence can be used to explore patterns in human behavior.
