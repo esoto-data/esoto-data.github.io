@@ -1,7 +1,7 @@
 name: "."
-title: "YOUR NAME"
+title: "Estefania Soto"
 description: |
-  YOUR NAME
+  Welcome to a student website by a student at Santa Barbara City College.
 output_dir: "docs"
 navbar:
   right:
@@ -10,3 +10,4 @@ navbar:
     - text: "About"
       href: about.html
 output: distill::distill_article
+
